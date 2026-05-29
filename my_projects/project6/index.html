@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Graphic Design Gallery</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- AOS Animation -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+  />
+</head>
+<body>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+
+      <h1>Graphic Design Gallery</h1>
+
+      <p>
+        Explore my creative collection of posters,
+        branding, social media designs,
+        and digital artwork.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- GALLERY -->
+
+  <section class="gallery-section">
+
+    <div class="gallery">
+
+      <div class="card" data-aos="zoom-in">
+        <img src="images/des1.jpg" alt="">
+      </div>
+
+      <div class="card" data-aos="fade-up">
+        <img src="images/des2.jpg" alt="">
+      </div>
+
+      <div class="card" data-aos="fade-right">
+        <img src="images/des3.jpg" alt="">
+      </div>
+
+      <div class="card" data-aos="fade-left">
+        <img src="images/des4.jpg" alt="">
+      </div>
+
+      <div class="card" data-aos="zoom-in-up">
+        <img src="images/des5.jpg" alt="">
+      </div>
+
+      <div class="card" data-aos="fade-down">
+        <img src="images/des6.jpg" alt="">
+      </div>
+
+      <div class="card" data-aos="zoom-in">
+        <img src="images/des7.jpg" alt="">
+      </div>
+
+      <div class="card" data-aos="fade-up">
+        <img src="images/des8.jpg" alt="">
+      </div>
+
+      <div class="card" data-aos="fade-right">
+        <img src="images/des9.jpg" alt="">
+      </div>
+
+      <div class="card" data-aos="fade-left">
+        <img src="images/des10.jpg" alt="">
+      </div>
+
+      <div class="card" data-aos="zoom-in-up">
+        <img src="images/des11.jpg" alt="">
+      </div>
+
+      <div class="card" data-aos="fade-down">
+        <img src="images/des12.jpg" alt="">
+      </div>
+
+      <div class="card" data-aos="zoom-in">
+        <img src="images/des13.jpg" alt="">
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- LIGHTBOX -->
+
+  <div class="lightbox" id="lightbox">
+
+    <span class="close">&times;</span>
+
+    <button class="prev">❮</button>
+
+    <img class="lightbox-img" src="" alt="">
+
+    <button class="next">❯</button>
+
+  </div>
+
+  <!-- JS -->
+
+  <script src="script.js"></script>
+
+  <!-- AOS -->
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: false
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,237 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0d0d0d;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* HERO */
+
+.hero{
+    height:55vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("images/des1.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:20px;
+}
+
+.hero-content{
+    z-index:2;
+}
+
+.hero-content h1{
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    max-width:700px;
+    margin:auto;
+
+    line-height:1.8;
+
+    color:#ddd;
+
+    font-size:18px;
+}
+
+/* GALLERY */
+
+.gallery-section{
+    width:92%;
+    margin:auto;
+    padding:80px 0;
+}
+
+.gallery{
+    columns:3 300px;
+    column-gap:20px;
+}
+
+.card{
+    position:relative;
+
+    margin-bottom:20px;
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    break-inside:avoid;
+
+    transition:0.4s;
+}
+
+.card img{
+    width:100%;
+    display:block;
+
+    border-radius:20px;
+
+    transition:0.5s;
+}
+
+/* HOVER */
+
+.card::before{
+
+    content:"View Design";
+
+    position:absolute;
+    inset:0;
+
+    background:rgba(0,0,0,0.45);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:28px;
+    font-weight:bold;
+
+    opacity:0;
+
+    transition:0.5s;
+
+    z-index:2;
+
+    pointer-events:none;
+}
+
+.card:hover img{
+    transform:scale(1.06);
+    filter:brightness(0.75);
+}
+
+.card:hover::before{
+    opacity:1;
+}
+
+/* LIGHTBOX */
+
+.lightbox{
+    position:fixed;
+    inset:0;
+
+    background:rgba(0,0,0,0.96);
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999;
+}
+
+.lightbox-img{
+    max-width:85%;
+    max-height:85%;
+
+    border-radius:20px;
+
+    animation:zoom 0.4s ease;
+}
+
+@keyframes zoom{
+
+    from{
+        transform:scale(0.7);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+
+}
+
+.close{
+    position:absolute;
+
+    top:20px;
+    right:40px;
+
+    color:white;
+
+    font-size:50px;
+
+    cursor:pointer;
+
+    z-index:10000;
+}
+
+.prev,
+.next{
+
+    position:absolute;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    background:rgba(255,255,255,0.15);
+
+    border:none;
+
+    color:white;
+
+    font-size:35px;
+
+    padding:12px 20px;
+
+    cursor:pointer;
+
+    border-radius:12px;
+
+    transition:0.3s;
+
+    z-index:10000;
+}
+
+.prev:hover,
+.next:hover{
+    background:white;
+    color:black;
+}
+
+.prev{
+    left:30px;
+}
+
+.next{
+    right:30px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero-content h1{
+        font-size:42px;
+    }
+
+    .hero-content p{
+        font-size:16px;
+    }
+
+}
